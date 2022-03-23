@@ -38,6 +38,8 @@ Will gain an ability to reach next scene
 
 Pop up, paused, abilities
 
+## Metroidvania
+
 New ability gained by solving the puzzle will open a new area / new puzzle
 
 
