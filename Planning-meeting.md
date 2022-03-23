@@ -20,23 +20,53 @@ Quit game
 
 ## Tutorial scene (P)
 
+Motivation (P)
+
 Scroll camera (P)
 
 Movement: walking, jumping, grab an object, move an object, drop an object (P)
 
 climb?, interact / read (L)
 
-Mini puzzles, riddles and environmental puzzles
+Mini puzzles, riddles, hidden areas/ puzzles and environmental puzzles
 
 Introducing mechanics
 
 Will gain an ability to reach next scene
 
+## Pause menu (L)
+
+### Resume
+
+Back to current scene
+
+### Controls
+
+Control manual
+
+### Quit
+
+Quit game
+
+## Main Game (L)
+
+Using learnt mechanics solve more difficult and complex puzzles to reach the end game
+
+## End Game
+
+Somehow collect earlier knowledge / abilities to escape?
+
 # Ideas
 
 ## HUD
 
-Pop up, paused, abilities
+Pop up
+
+Paused
+
+Abilities
+
+Map ?
 
 ## Metroidvania
 
