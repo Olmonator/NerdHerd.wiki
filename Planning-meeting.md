@@ -24,7 +24,7 @@ Motivation (P)
 
 Scroll camera (P)
 
-Environment: Background, tiles
+Environment: Background, tiles (P)
 
 Movement: walking, jumping, grab an object, move an object, drop an object (P)
 
